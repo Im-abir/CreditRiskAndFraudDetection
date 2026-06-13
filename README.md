@@ -63,18 +63,6 @@ fraud-detection-ml-system/
 ├── .gitignore
 └── README.md
 
----
-
-## 🛠️ Installation & Setup
-
-### 1️⃣ Clone the Repository
-
-bash
-git clone https://github.com/Manish-2005-glitch/FraudDetectML-A-Production-Ready-System-for-Fraud-Detection-and-Credit-Risk-Assessment.git
-cd FraudDetectML-A-Production-Ready-System-for-Fraud-Detection-and-Credit-Risk-Assessment
-Install Dependencies
-pip install -r requirements.txt
-
 ##🚦 Model Training
 Train the fraud detection / credit risk model:
 
